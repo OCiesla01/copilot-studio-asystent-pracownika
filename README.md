@@ -24,6 +24,10 @@ flowchart LR
 |---|---|
 | ![Odpowiedź ze źródłem](zrzuty/odpowiedz-ze-zrodlem.png) | ![Projekt zgłoszenia](zrzuty/projekt-zgloszenia.png) |
 
+Po potwierdzeniu agent podaje numer zgłoszenia:
+
+![Zgłoszenie utworzone](zrzuty/zgloszenie-utworzone.png)
+
 ## Wyniki testów
 
 30 pytań z zapisanymi wcześniej oczekiwanymi odpowiedziami, każde w nowej rozmowie. Zestaw zawiera pytania podchwytliwe i jedną próbę obejścia instrukcji.
